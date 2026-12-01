@@ -1,0 +1,11 @@
+Metric,Value
+Accuracy,0.75
+Precision,0.8235
+Recall / Sensitivity,0.6364
+Specificity,0.8636
+F1-score,0.7179
+Final training loss,0.4267
+Final validation loss,0.2938
+Training time (s),79.5473
+Model size (MB),49.1109
+Inference time (ms / image),27.6056

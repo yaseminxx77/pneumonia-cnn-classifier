@@ -1,0 +1,1 @@
+[{"name": "conv1", "kernel": [3, 3, 1, 32], "bias": [32]}, {"name": "conv2", "kernel": [3, 3, 32, 64], "bias": [64]}, {"name": "conv3", "kernel": [3, 3, 64, 128], "bias": [128]}, {"name": "dense", "kernel": [32768, 128], "bias": [128]}, {"name": "output", "kernel": [128, 1], "bias": [1]}]
